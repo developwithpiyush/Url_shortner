@@ -95,7 +95,7 @@ DB_PASSWORD=your_password
 3. Install PHP and JS dependencies
 
 ```bash
-composer install
+composer install --ignore=platform-reqs
 npm install
 ```
 
